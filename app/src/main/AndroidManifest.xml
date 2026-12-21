@@ -29,6 +29,12 @@
             android:supportsPictureInPicture="true"
             android:resizeableActivity="true"
             android:configChanges="keyboardHidden|orientation|screenSize|smallestScreenSize|screenLayout">
+            <meta-data android:name="com.yagay.ycommon.PLUGIN_ID" android:value="yhongguo" />
+            <meta-data android:name="com.yagay.ycommon.PLUGIN_PROTOCOL" android:value="1" />
+            <intent-filter>
+                <action android:name="com.yagay.ycommon.PLUGIN_ENTRY" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
