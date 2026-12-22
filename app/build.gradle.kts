@@ -147,3 +147,6 @@ val verifyReleaseSigning by tasks.registering {
 tasks.matching { it.name == "preReleaseBuild" }.configureEach {
     dependsOn(verifyReleaseSigning)
 }
+
+// Shared independent-app runtime (locked YCommon source, existing app identity retained).
+apply(from = rootProject.file("gradle/ycommon-runtime.gradle"))

@@ -107,6 +107,10 @@ private fun readManualPipButtonVisible(context: Context): Boolean =
         .getBoolean(MANUAL_PIP_BUTTON_VISIBLE, true)
 
 class MainActivity : ComponentActivity() {
+    override fun attachBaseContext(base: android.content.Context) {
+        super.attachBaseContext(com.yagay.common.sdk.plugin.YPluginRuntime.wrap(base))
+    }
+
     /** PiP is a display mode for the existing Media3 session, not a second service. */
     var videoInPictureInPicture by mutableStateOf(false)
         private set
