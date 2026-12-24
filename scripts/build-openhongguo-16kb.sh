@@ -7,10 +7,10 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 AAR="$ROOT/app/libs/openhongguo-16kb-recovery.aar"
 STAMP="$AAR.buildstamp"
-PATCH_ID="v8-upstream-auto-921ad343bc66-player-empty-strictid"
+PATCH_ID="v8-upstream-auto-7df167c9572e-player-empty-strictid"
 SOURCE_REPO="https://github.com/beilunyang/openhongguo.git"
-SOURCE_TAG="main@921ad343"
-SOURCE_SHA="921ad343bc66dfb99210a3e3905f927542f21bbc"
+SOURCE_TAG="main@7df167c9"
+SOURCE_SHA="7df167c9572e7c12ed00f009bb212190eb7175f6"
 GOMOBILE_VERSION="v0.0.0-20261011034528-197770444867"
 
 # An ELF-aligned AAR may still contain the obsolete, already-cached v2
